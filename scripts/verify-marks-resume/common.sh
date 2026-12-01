@@ -7,7 +7,7 @@ fi
 
 set -euo pipefail
 
-export PLAYWRIGHT_VERSION="${PLAYWRIGHT_VERSION:-1.65.0}"
+export PLAYWRIGHT_VERSION="${PLAYWRIGHT_VERSION:-1.65.1}"
 LOCK_FILE="/tmp/marks-resume-verify.lock"
 
 read_lock() {

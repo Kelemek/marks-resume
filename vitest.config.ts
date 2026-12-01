@@ -5,6 +5,13 @@ export default getViteConfig({
   test: {
     include: ['src/**/*.{test,spec}.{ts,tsx}', 'tests/**/*.{test,spec}.{ts,tsx}'],
     environment: 'happy-dom',
+    environmentOptions: {
+      happyDOM: {
+        settings: {
+          enableIframePageLoading: true,
+        },
+      },
+    },
     globals: true,
     coverage: {
       provider: 'v8',
