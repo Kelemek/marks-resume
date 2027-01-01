@@ -28,9 +28,9 @@
     "@types/file-saver": "^2.0.7",
     "@vitest/coverage-v8": "^4.1.12",
     "dotenv": "^18.0.10",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.66.1",
     "happy-dom": "^21.0.4",
-    "playwright": "1.65.1",
+    "playwright": "1.66.1",
     "typescript": "^6.0.3",
     "vitest": "^4.1.12"
   }
