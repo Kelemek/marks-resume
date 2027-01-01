@@ -16,12 +16,12 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.120.0",
+    "@supabase/supabase-js": "^2.121.0",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
+    "astro": "^7.5.8",
     "file-saver": "^2.0.5",
-    "posthog-js": "^1.456.3",
+    "posthog-js": "^1.469.0",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
