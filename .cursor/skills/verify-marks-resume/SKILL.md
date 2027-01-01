@@ -11,7 +11,7 @@ The site is one page, `/`. There is no second route.
 
 ## Launch
 
-From the repo root, with Node **22.23.4+** (`.nvmrc`) and dependencies already installed (`npm ci`):
+From the repo root, with Node **24.24.0+** (`.nvmrc`) and dependencies already installed (`npm ci`):
 
 ```bash
 export MARKS_RESUME_VERIFY_RUN_ID="${MARKS_RESUME_VERIFY_RUN_ID:-$(date +%s)}"
@@ -48,7 +48,7 @@ If doctor fails, read `build.log` and `preview.log` in the run directory before 
 
 ## Drive
 
-Harness: **Playwright 1.65.0**, a devDependency (`playwright` in `package.json`, pin also in `scripts/verify-marks-resume/common.sh`). The scripts always open `http://127.0.0.1:$MARKS_RESUME_VERIFY_PORT`. There is no URL override, so a drive cannot be aimed at production by accident.
+Harness: **Playwright 1.66.1**, a devDependency (`playwright` in `package.json`, pin also in `scripts/verify-marks-resume/common.sh`). The scripts always open `http://127.0.0.1:$MARKS_RESUME_VERIFY_PORT`. There is no URL override, so a drive cannot be aimed at production by accident.
 
 Read the feature map first: [features/README.md](./features/README.md).
 
