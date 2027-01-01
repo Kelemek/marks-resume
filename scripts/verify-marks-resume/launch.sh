@@ -38,8 +38,8 @@ if ! command -v node >/dev/null || ! command -v npm >/dev/null; then
   echo "[verify-marks-resume] node and npm are required" >&2
   exit 1
 fi
-if ! node -e 'const [maj, min, pat] = process.versions.node.split(".").map(Number); if (maj < 22 || (maj === 22 && (min < 23 || (min === 23 && pat < 4)))) process.exit(1)'; then
-  echo "[verify-marks-resume] Node $(node -v) is too old. Use Node 22.23.4 or newer (.nvmrc)." >&2
+if ! node -e 'const [maj, min, pat] = process.versions.node.split(".").map(Number); if (maj < 24 || (maj === 24 && (min < 24 || (min === 24 && pat < 0)))) process.exit(1)'; then
+  echo "[verify-marks-resume] Node $(node -v) is too old. Use Node 24.24.0 or newer (.nvmrc)." >&2
   exit 1
 fi
 if [[ ! -x "${ROOT}/node_modules/.bin/astro" ]]; then
